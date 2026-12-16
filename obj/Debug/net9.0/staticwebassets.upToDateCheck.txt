@@ -1,5 +1,10 @@
+wwwroot\bootstrap-icons\font\bootstrap-icons.min.css
+wwwroot\bootstrap-icons\font\fonts\bootstrap-icons.woff
+wwwroot\bootstrap-icons\font\fonts\bootstrap-icons.woff2
+wwwroot\css\route.css
 wwwroot\css\site.css
 wwwroot\favicon.ico
+wwwroot\images\default-avatar.png
 wwwroot\js\site.js
 wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css
 wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css.map
@@ -63,7 +68,7 @@ wwwroot\lib\jquery\dist\jquery.slim.min.map
 wwwroot\lib\jquery\LICENSE.txt
 D:\code\C#\GymManagementSystemNew\wwwroot\css\site.css
 D:\code\C#\GymManagementSystemNew\wwwroot\favicon.ico
-D:\code\C#\GymManagementSystemNew\wwwroot\js\site.js
+D:\code\C#\GymManagementSystemNew\wwwroot\bootstrap-icons\font\bootstrap-icons.min.css
 D:\code\C#\GymManagementSystemNew\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css
 D:\code\C#\GymManagementSystemNew\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css.map
 D:\code\C#\GymManagementSystemNew\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css
@@ -123,3 +128,5 @@ D:\code\C#\GymManagementSystemNew\wwwroot\lib\jquery\dist\jquery.slim.js
 D:\code\C#\GymManagementSystemNew\wwwroot\lib\jquery\dist\jquery.slim.min.js
 D:\code\C#\GymManagementSystemNew\wwwroot\lib\jquery\dist\jquery.slim.min.map
 D:\code\C#\GymManagementSystemNew\wwwroot\lib\jquery\LICENSE.txt
+D:\code\C#\GymManagementSystemNew\wwwroot\css\route.css
+D:\code\C#\GymManagementSystemNew\wwwroot\js\site.js

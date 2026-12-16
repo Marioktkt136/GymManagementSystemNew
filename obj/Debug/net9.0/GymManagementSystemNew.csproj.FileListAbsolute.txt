@@ -155,7 +155,6 @@ D:\code\C#\GymManagementSystemNew\obj\Debug\net9.0\scopedcss\bundle\GymManagemen
 D:\code\C#\GymManagementSystemNew\obj\Debug\net9.0\scopedcss\projectbundle\GymManagementSystemNew.bundle.scp.css
 D:\code\C#\GymManagementSystemNew\obj\Debug\net9.0\compressed\ptlodu8zva-{0}-b9sayid5wm-b9sayid5wm.gz
 D:\code\C#\GymManagementSystemNew\obj\Debug\net9.0\compressed\92dfn8vc06-{0}-61n19gt1b8-61n19gt1b8.gz
-D:\code\C#\GymManagementSystemNew\obj\Debug\net9.0\compressed\69b2tj0lwc-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
 D:\code\C#\GymManagementSystemNew\obj\Debug\net9.0\compressed\5rll0g9oyt-{0}-bqjiyaj88i-bqjiyaj88i.gz
 D:\code\C#\GymManagementSystemNew\obj\Debug\net9.0\compressed\qgc64qdw7p-{0}-c2jlpeoesf-c2jlpeoesf.gz
 D:\code\C#\GymManagementSystemNew\obj\Debug\net9.0\compressed\fpwpthqhqm-{0}-erw9l3u2r3-erw9l3u2r3.gz
@@ -229,3 +228,7 @@ D:\code\C#\GymManagementSystemNew\obj\Debug\net9.0\refint\GymManagementSystemNew
 D:\code\C#\GymManagementSystemNew\obj\Debug\net9.0\GymManagementSystemNew.pdb
 D:\code\C#\GymManagementSystemNew\obj\Debug\net9.0\GymManagementSystemNew.genruntimeconfig.cache
 D:\code\C#\GymManagementSystemNew\obj\Debug\net9.0\ref\GymManagementSystemNew.dll
+D:\code\C#\GymManagementSystemNew\obj\Debug\net9.0\GymManagementSystemNew.sourcelink.json
+D:\code\C#\GymManagementSystemNew\obj\Debug\net9.0\compressed\sfyorrn7nl-{0}-nswed3g6lk-nswed3g6lk.gz
+D:\code\C#\GymManagementSystemNew\obj\Debug\net9.0\compressed\k1fi85xy0u-{0}-4yzn95he1t-4yzn95he1t.gz
+D:\code\C#\GymManagementSystemNew\obj\Debug\net9.0\compressed\69b2tj0lwc-{0}-f1wult1rm7-f1wult1rm7.gz
